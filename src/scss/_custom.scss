@@ -407,13 +407,23 @@
 
 // blog
 
-.blog-shape {
-    width: 240px;
-    height: 720px;
-    right: -140px;
-    top: 4780px;
-    bottom: -240px;
-    overflow: hidden;
+// blog
+
+.blog-section {
+    overflow: hidden;  
+   
+
+    .container {
+        position: relative;
+        z-index: 2;     
+    }
+}
+
+.rectangular-shape {
+    width: 200px;
+    height: 700px;
+    right: 50px;
+    top: 10px;         
     background: linear-gradient(180deg, #4a90f0 0%, rgba(74, 144, 240, 0.12) 100%);
     transform: rotate(45deg);
     z-index: 1;
